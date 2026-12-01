@@ -37,7 +37,7 @@ Algoritma
 9. Tampilkan hasil energi total dalam Wh, lalu kembali ke langkah 2.
 10. Periksa apakah memilih menu 2. 
     ● Jika ya, lanjut ke langkah 11.
-    ● Jika tidak, lanjut ke langkah 17.
+    ● Jika tidak, lanjut ke langkah 18.
 11. Masukkan tegangan baterai dalam satuan V.
 12. Masukkan kapasitas baterai dalam satuan Ah.
 13. Masukkan efisiensi sistem dalam satuan %.
@@ -54,7 +54,7 @@ Algoritma
 20. Masukkan kapasitas baterai dalam satuan Ah.
 21. Masukkan daya perangkat dalam satuan W.
 22. Masukkan efisiensi sistem dalam satuan %.
-23. Periksa apakah tegangan, kapasitas, dan daya lebih dari 0 serta efisiensi lebih dari 0 dan maksimal 100.
+23. Periksa apakah tegangan, kapasitas, daya, dan efisiensi lebih dari 0 dan maksimal 100.
     ● Jika ya, hitung energi total = tegangan × kapasitas dan lanjut ke langkah 24.
     ● Jika tidak, tampilkan pesan kesalahan dan kembali ke langkah 19.
 24. Hitung efisiensi desimal = efisiensi / 100.
@@ -77,8 +77,8 @@ Algoritma
 37. Ambil bilangan bulat jam dari hasil lama backup.
 38. Hitung menit dari sisa desimal jam × 60, kemudian bulatkan.
 39. Periksa apakah menitnya sebesar 60 menit.
-    ● Jika ya, tambahkan jam sebanyak 1 dan ubah menit menjadi 0 lalu lanjut ke langkah 39.
-    ● Jika tidak, lanjut ke langkah 39.
+    ● Jika ya, tambahkan jam sebanyak 1 dan ubah menit menjadi 0 lalu lanjut ke langkah 40.
+    ● Jika tidak, lanjut ke langkah 40.
 40. Tampilkan durasi backup dalam jam dan menit, lalu kembali ke langkah 2.
 41. Periksa apakah memilih menu 5. 
     ● Jika ya, lanjut ke langkah 42.
