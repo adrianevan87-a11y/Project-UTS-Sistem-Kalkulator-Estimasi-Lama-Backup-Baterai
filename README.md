@@ -45,68 +45,74 @@ Algoritma
     ● Jika ya, hitung energi total = tegangan × kapasitas dan lanjut ke langkah 15.
     ● Jika tidak, tampilkan pesan kesalahan dan kembali ke langkah 11.
 15. Hitung efisiensi desimal = efisiensi / 100.
-16. Hitung energi efektif = energi total × efisiensi desimal, tampilkan energi total dan energi efektif dalam Wh, lalu kembali ke langkah 2.
-17. Periksa apakah memilih menu 3. 
-    ● Jika ya, lanjut ke langkah 18.
-    ● Jika tidak, lanjut ke langkah 27.
-18. Masukkan tegangan baterai dalam satuan V.
-19. Masukkan kapasitas baterai dalam satuan Ah.
-20. Masukkan daya perangkat dalam satuan W.
-21. Masukkan efisiensi sistem dalam satuan %.
-22. Periksa apakah tegangan, kapasitas, dan daya lebih dari 0 serta efisiensi lebih dari 0 dan maksimal 100.
-    ● Jika ya, hitung energi total = tegangan × kapasitas dan lanjut ke langkah 23.
-    ● Jika tidak, tampilkan pesan kesalahan dan kembali ke langkah 18.
-23. Hitung efisiensi desimal = efisiensi / 100.
-24. Hitung energi efektif = energi total × efisiensi desimal.
-25. Hitung lama backup = energi efektif / daya perangkat.
-26. Tampilkan estimasi lama backup dalam jam, lalu kembali ke langkah 2.
-27. Periksa apakah memilih menu 4. 
-    ● Jika ya, lanjut ke langkah 28.
-    ● Jika tidak, lanjut ke langkah .
-28. Masukkan tegangan baterai dalam satuan V.
-29. Masukkan kapasitas baterai dalam satuan Ah.
-30. Masukkan daya perangkat dalam satuan W.
-31. Masukkan efisiensi sistem dalam satuan %.
+16. Hitung energi efektif = energi total × efisiensi desimal.
+17. Tampilkan energi total dan energi efektif dalam Wh, lalu kembali ke langkah 2.
+18. Periksa apakah memilih menu 3. 
+    ● Jika ya, lanjut ke langkah 19.
+    ● Jika tidak, lanjut ke langkah 28.
+19. Masukkan tegangan baterai dalam satuan V.
+20. Masukkan kapasitas baterai dalam satuan Ah.
+21. Masukkan daya perangkat dalam satuan W.
+22. Masukkan efisiensi sistem dalam satuan %.
+23. Periksa apakah tegangan, kapasitas, dan daya lebih dari 0 serta efisiensi lebih dari 0 dan maksimal 100.
+    ● Jika ya, hitung energi total = tegangan × kapasitas dan lanjut ke langkah 24.
+    ● Jika tidak, tampilkan pesan kesalahan dan kembali ke langkah 19.
+24. Hitung efisiensi desimal = efisiensi / 100.
+25. Hitung energi efektif = energi total × efisiensi desimal.
+26. Hitung lama backup = energi efektif / daya perangkat.
+27. Tampilkan estimasi lama backup dalam jam, lalu kembali ke langkah 2.
+28. Periksa apakah memilih menu 4. 
+    ● Jika ya, lanjut ke langkah 29.
+    ● Jika tidak, lanjut ke langkah 41.
+29. Masukkan tegangan baterai dalam satuan V.
+30. Masukkan kapasitas baterai dalam satuan Ah.
+31. Masukkan daya perangkat dalam satuan W.
+32. Masukkan efisiensi sistem dalam satuan %.
 33. Periksa apakah seluruh input valid.
-34. Jika input tidak valid, tampilkan pesan kesalahan dan kembali ke langkah 29.
-35. Jika input valid, hitung energi total = tegangan × kapasitas.
-36. Hitung efisiensi desimal = efisiensi / 100.
-37. Hitung energi efektif = energi total × efisiensi desimal.
-38. Hitung lama backup = energi efektif / daya perangkat.
-39. Ambil bilangan bulat jam dari hasil lama backup.
-40. Hitung menit dari sisa desimal jam × 60, kemudian bulatkan.
-41. Jika menit sama dengan 60, tambahkan jam sebanyak 1 dan ubah menit menjadi 0.
-42. Tampilkan durasi backup dalam jam dan menit, lalu kembali ke langkah 2.
-
-Jika memilih menu 5 (Menghitung Semua Secara Lengkap):
-
-43. Masukkan tegangan baterai (V).
-44. Masukkan kapasitas baterai (Ah).
-45. Masukkan daya perangkat (W).
-46. Masukkan efisiensi sistem (%).
-47. Periksa apakah seluruh input valid.
-48. Jika input tidak valid, tampilkan pesan kesalahan dan kembali ke langkah 43.
-49. Jika input valid, hitung energi total = tegangan × kapasitas.
-50. Hitung efisiensi desimal = efisiensi / 100.
-51. Hitung energi efektif = energi total × efisiensi desimal.
-52. Hitung lama backup = energi efektif / daya perangkat.
-53. Konversikan lama backup menjadi jam dan menit.
-54. Jika menit sama dengan 60, tambahkan jam sebanyak 1 dan ubah menit menjadi 0.
-55. Tampilkan seluruh data input dan hasil perhitungan, meliputi energi total, energi efektif, estimasi backup, serta durasi jam dan menit, lalu kembali ke langkah 2.
-
-Jika memilih menu 6 (Informasi Rumus):
-
-56. Tampilkan rumus energi total baterai.
-57. Tampilkan rumus efisiensi desimal.
-58. Tampilkan rumus energi efektif baterai.
-59. Tampilkan rumus estimasi lama backup.
-60. Tampilkan rumus konversi jam dan menit beserta penjelasannya, lalu kembali ke langkah 2.
-
-Jika memilih menu 7 (Keluar):
-
+    ● Jika ya, hitung energi total = tegangan × kapasitas dan lanjut ke langkah 34.
+    ● Jika tidak, tampilkan pesan kesalahan dan kembali ke langkah 29.
+34. Hitung efisiensi desimal = efisiensi / 100.
+35. Hitung energi efektif = energi total × efisiensi desimal.
+36. Hitung lama backup = energi efektif / daya perangkat.
+37. Ambil bilangan bulat jam dari hasil lama backup.
+38. Hitung menit dari sisa desimal jam × 60, kemudian bulatkan.
+39. Periksa apakah menitnya sebesar 60 menit.
+    ● Jika ya, tambahkan jam sebanyak 1 dan ubah menit menjadi 0 lalu lanjut ke langkah 39.
+    ● Jika tidak, lanjut ke langkah 39.
+40. Tampilkan durasi backup dalam jam dan menit, lalu kembali ke langkah 2.
+41. Periksa apakah memilih menu 5. 
+    ● Jika ya, lanjut ke langkah 42.
+    ● Jika tidak, lanjut ke langkah 53.
+42. Masukkan tegangan baterai dengan satuan V.
+43. Masukkan kapasitas baterai dengan satuan Ah.
+44. Masukkan daya perangkat dengan satuan W.
+45. Masukkan efisiensi sistem dengan satuan %.
+46. Periksa apakah seluruh input valid.
+    ● Jika ya, hitung energi total = tegangan × kapasitas dan lanjut ke langkah 47.
+    ● Jika tidak, tampilkan pesan kesalahan dan kembali ke langkah 42.
+47. Hitung efisiensi desimal = efisiensi / 100.
+48. Hitung energi efektif = energi total × efisiensi desimal.
+49. Hitung lama backup = energi efektif / daya perangkat.
+50. Konversikan lama backup menjadi jam dan menit.
+51. Periksa apakah menitnya sebesar 60.
+    ● Jika ya, tambahkan jam sebanyak 1 dan ubah menit menjadi 0 lalu lanjut ke langkah 52.
+    ● Jika tidak, lanjut ke langkah 52.
+52. Tampilkan seluruh data input dan hasil perhitungan, meliputi energi total, energi efektif, estimasi backup, serta durasi jam dan menit, lalu kembali ke langkah 2.
+53. Periksa apakah memilih menu 6. 
+    ● Jika ya, lanjut ke langkah 54.
+    ● Jika tidak, lanjut ke langkah 59.
+54. Tampilkan rumus energi total baterai.
+55. Tampilkan rumus efisiensi desimal.
+56. Tampilkan rumus energi efektif baterai.
+57. Tampilkan rumus estimasi lama backup.
+58. Tampilkan rumus konversi jam dan menit beserta penjelasannya, lalu kembali ke langkah 2.
+59. Periksa apakah memilih menu 7. 
+    ● Jika ya, lanjut ke langkah 61.
+    ● Jika tidak, lanjut ke langkah 60.
+60. Tampilkan pesan pilihan tidak valid, lalu kembali ke langkah 2.
 61. Tampilkan pesan terima kasih.
 62. Selesai.
 
-Jika pilihan menu tidak sesuai:
 
-63. Tampilkan pesan pilihan tidak valid, lalu kembali ke langkah 2.
+
+
