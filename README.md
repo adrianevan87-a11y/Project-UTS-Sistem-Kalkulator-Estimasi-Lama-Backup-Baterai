@@ -113,6 +113,7 @@ Algoritma
 61. Tampilkan pesan terima kasih.
 62. Selesai.
 
+<img width="940" height="1329" alt="image" src="https://github.com/user-attachments/assets/d4c3916b-2a82-4d66-be13-fd85be24a29c" />
 
 
 
